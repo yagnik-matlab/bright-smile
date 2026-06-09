@@ -11,9 +11,60 @@ const appineventoBadgeScriptUrl = `${appineventoFeUrl}appinevento-badge.js`;
 const previewScriptUrl = `${appineventoFeUrl}appinevento-preview-bridge.js`;
 
 export const metadata = {
-  title: 'BrightSmile Dental — Your Smile, Our Passion',
+  title: {
+    default: 'BrightSmile Dental — Your Smile, Our Passion',
+    template: '%s | BrightSmile Dental',
+  },
   description:
-    'Experience world-class dental care in a warm, modern environment. Book your appointment online today.',
+    'Experience world-class dental care in a warm, modern environment. Board-certified dentists offering general dentistry, orthodontics, pediatric dentistry, oral surgery, and more. Book your appointment online today.',
+  keywords: [
+    'dentist',
+    'dental clinic',
+    'dental care',
+    'orthodontics',
+    'Invisalign',
+    'pediatric dentistry',
+    'oral surgery',
+    'periodontics',
+    'endodontics',
+    'root canal',
+    'dental implants',
+    'teeth cleaning',
+    'San Francisco dentist',
+    'BrightSmile Dental',
+  ],
+  authors: [{ name: 'BrightSmile Dental' }],
+  creator: 'BrightSmile Dental',
+  metadataBase: new URL('https://brightsmile.dental'),
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    title: 'BrightSmile Dental — Your Smile, Our Passion',
+    description:
+      'Experience world-class dental care in a warm, modern environment. Board-certified dentists offering comprehensive dental services. Book online today.',
+    url: '/',
+    siteName: 'BrightSmile Dental',
+    locale: 'en_US',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'BrightSmile Dental — Your Smile, Our Passion',
+    description:
+      'Experience world-class dental care in a warm, modern environment. Book your appointment online today.',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
 };
 
 export default function RootLayout({

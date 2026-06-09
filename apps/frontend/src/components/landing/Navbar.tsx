@@ -9,6 +9,7 @@ const navLinks = [
   { label: 'Services', href: '#services' },
   { label: 'Our Team', href: '#doctors' },
   { label: 'Testimonials', href: '#testimonials' },
+  { label: 'FAQ', href: '#faq' },
   { label: 'Book Now', href: '#appointment' },
 ];
 

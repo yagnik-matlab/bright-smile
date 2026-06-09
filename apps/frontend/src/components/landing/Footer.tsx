@@ -1,11 +1,11 @@
 import { BrandIcon } from '@/components/brand/BrandIcon';
-import { Phone, Mail, MapPin } from 'lucide-react';
+import { Phone, Mail, MapPin, Facebook, Instagram, Twitter } from 'lucide-react';
 
 export function Footer() {
   return (
     <footer className="border-t border-border py-12">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-2">
@@ -16,6 +16,36 @@ export function Footer() {
               Providing exceptional dental care with compassion and expertise. Your smile is our
               priority.
             </p>
+            {/* Social links */}
+            <div className="flex items-center gap-3">
+              <a
+                href="https://www.facebook.com/brightsmile.dental"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="BrightSmile Dental on Facebook"
+                className="size-9 rounded-lg bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary/10 hover:text-primary transition-colors cursor-pointer"
+              >
+                <Facebook className="size-4" />
+              </a>
+              <a
+                href="https://www.instagram.com/brightsmile.dental"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="BrightSmile Dental on Instagram"
+                className="size-9 rounded-lg bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary/10 hover:text-primary transition-colors cursor-pointer"
+              >
+                <Instagram className="size-4" />
+              </a>
+              <a
+                href="https://twitter.com/brightsmile_dental"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="BrightSmile Dental on Twitter"
+                className="size-9 rounded-lg bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary/10 hover:text-primary transition-colors cursor-pointer"
+              >
+                <Twitter className="size-4" />
+              </a>
+            </div>
           </div>
 
           {/* Contact */}
@@ -46,7 +76,7 @@ export function Footer() {
           {/* Quick Links */}
           <div className="space-y-4">
             <h3 className="text-sm font-semibold text-foreground">Quick Links</h3>
-            <div className="space-y-2">
+            <nav className="space-y-2" aria-label="Footer navigation">
               <a href="#services" className="block text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
                 Services
               </a>
@@ -56,9 +86,22 @@ export function Footer() {
               <a href="#testimonials" className="block text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
                 Testimonials
               </a>
+              <a href="#faq" className="block text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
+                FAQ
+              </a>
               <a href="#appointment" className="block text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
                 Book Appointment
               </a>
+            </nav>
+          </div>
+
+          {/* Hours */}
+          <div className="space-y-4">
+            <h3 className="text-sm font-semibold text-foreground">Office Hours</h3>
+            <div className="space-y-2 text-sm text-muted-foreground">
+              <p>Monday – Friday: 8:00 AM – 6:00 PM</p>
+              <p>Saturday: 9:00 AM – 2:00 PM</p>
+              <p>Sunday: Closed</p>
             </div>
           </div>
         </div>

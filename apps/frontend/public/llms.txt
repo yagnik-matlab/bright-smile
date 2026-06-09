@@ -1,0 +1,27 @@
+# BrightSmile Dental
+
+> Comprehensive dental care in San Francisco — general dentistry, orthodontics, pediatric dentistry, oral surgery, periodontics, and endodontics.
+
+## Pages
+- [Home](https://brightsmile.dental): Landing page with services, team, testimonials, and appointment booking
+- [Services](https://brightsmile.dental/#services): Full range of dental services offered
+- [Our Team](https://brightsmile.dental/#doctors): Board-certified dental professionals
+- [Testimonials](https://brightsmile.dental/#testimonials): Patient reviews and experiences
+- [FAQ](https://brightsmile.dental/#faq): Common questions about dental care
+- [Book Appointment](https://brightsmile.dental/#appointment): Online appointment scheduling
+
+## Services
+- General Dentistry: Exams, cleanings, fillings, preventive care
+- Orthodontics: Invisalign and traditional braces
+- Pediatric Dentistry: Gentle dental care for children
+- Oral Surgery: Wisdom teeth extraction, dental implants, corrective jaw surgery
+- Periodontics: Gum disease treatment and dental implantology
+- Endodontics: Root canal therapy and dental pulp treatment
+
+## Contact
+- Phone: (555) 123-4567
+- Email: hello@brightsmile.dental
+- Address: 123 Dental Way, Suite 200, San Francisco, CA 94102
+
+## Optional
+- [llms-full.txt](https://brightsmile.dental/llms-full.txt): Full site content for AI ingestion
